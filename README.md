@@ -1,5 +1,7 @@
 # MLexamples
 
+Colecction and example code to illuistrate some machine learning conceptps.
+
 ## Code examples 
 
 Some examples of Machine Learning codes for pedagogical purposes
@@ -42,7 +44,7 @@ Support Vector Machines:
     - [Part 3: The Radial (RBF) Kernel](https://www.youtube.com/watch?v=Qc5IyLW_hns)
 - Theory and fundamentals:
     - **(Best SVM class)** [Support Vector Machines, Patrick Winston](https://www.youtube.com/watch?v=_PwhiWxHK8o). Full course MIT 6.034 Artificial Intelligence, Fall 2010: <http://ocw.mit.edu/6-034F10>
-    - [Chapter 07 of book *Pattern Recognition and Machine Learning* by Christopher Bishop](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/)
+    - [Chapter 07 (Sparse Kernel Machines) of book *Pattern Recognition and Machine Learning* by Christopher Bishop](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/)
 
 
 
